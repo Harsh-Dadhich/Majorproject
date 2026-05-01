@@ -1,30 +1,43 @@
+
 <style>
-  .search-btn{
+  .search-btn {
     background-color: #fe424d;
     color: #fff;
     border-radius: 25px;
-    padding: 0 1rem 0 1rem;
+    padding: 0 1rem;
     display: flex;
     align-items: center;
     gap: 5px;
   }
 
-  .search-btn:hover{
+  .search-btn:hover {
     background-color: #fe424d;
     color: #fff;
   }
-  .search-btn i {
-    display: inline;
-  }
 
-  .search-inp{
+  .search-inp {
     border-radius: 25px;
-    padding: 0.5rem 3rem 0.5rem 3rem;
+    padding: 0.5rem 1.5rem;
     font-size: 1rem;
     text-align: center;
   }
 
+  @media (max-width: 768px) {
+  .navbar-collapse {
+    position: absolute;
+    top: 60px;        
+    left: 0;
+    right: 0;
+    background-color: white;
+    z-index: 1050;    
+    padding: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid #ddd;
+  }
+}
 </style>
+
+
 
 <nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
   <div class="container-fluid">
@@ -33,7 +46,7 @@
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
-      <div class="navbar-nav">
+      <div class="navbar-nav me-3">
         <!-- <a class="nav-link" href="/">Home</a> -->
         <a class="nav-link" href="/listings">Explore</a>
       </div>
@@ -43,7 +56,7 @@
           <input class="form-control me-2 search-inp" type="search" placeholder="Search destinations" aria-label="Search"/>
           <button class="btn search-btn" type="submit"><i class="fa-solid fa-magnifying-glass"></i> Search </button>
         </form> -->
-        <form class="d-flex" role="search" action="/listings/search" method="GET">
+        <form class="d-flex flex-grow-1 me-3" role="search" action="/listings/search" method="GET">
     
     <input 
       class="form-control me-2 search-inp" 
